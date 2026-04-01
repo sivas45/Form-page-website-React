@@ -1,0 +1,63 @@
+body {
+    background: whitesmoke;
+}
+h1{
+    text-align: center;
+    color:dodgerblue;
+}
+
+#react{
+    color:black;
+}
+
+fieldset{
+    border: none;
+}
+
+label{
+padding: 5px;
+color:brown;
+display: block;
+}
+
+input {
+    display: block;
+    width: 100%;
+    /* margin-bottom: 15px; */
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    display: inline;
+    width: 10%;
+}
+
+textarea{
+    display: block;
+}
+
+button{
+    height:80px;
+    width:200px;
+    background-color: greenyellow;
+    color: black;
+    display:inline;
+    margin:60px;
+    text-align: center;
+    border-radius: 100px;
+}
+
+select {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
